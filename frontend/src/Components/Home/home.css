@@ -1,0 +1,319 @@
+.chat-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  height: 100vh;
+  overflow: hidden;
+  background: #0d1117;
+  color: #e5e7eb;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #05070a;
+  border-right: 1px solid rgba(255,255,255,0.08);
+
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+
+  height: 100vh;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  box-sizing: border-box;
+}
+
+/* SIDEBAR SCROLLBAR */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+  border-radius: 20px;
+}
+
+/* LOGO */
+.logo {
+  color: #6C4EB4;
+  font-size: 22px;
+  font-weight: bold;
+
+
+  flex-shrink: 0;
+}
+
+/* NEW CHAT BUTTON */
+.new-chat-btn {
+  width: 100%;
+
+  padding: 12px;
+
+  background: white;
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  color: black;
+ margin-top: 70px;
+  margin-bottom: 25px;
+
+  transition: 0.25s ease;
+
+  flex-shrink: 0;
+}
+
+.new-chat-btn:hover {
+  
+  opacity: 0.9;
+}
+
+/* HISTORY */
+.history-title {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 10px;
+ text-align: left;
+  flex-shrink: 0;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  overflow-y: auto;
+
+  flex: 1;
+
+  padding-right: 4px;
+}
+
+/* HISTORY SCROLLBAR */
+.history-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.history-list::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.12);
+  border-radius: 20px;
+}
+
+.history-item {
+  padding: 10px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s ease;
+
+  flex-shrink: 0;
+}
+
+.history-item:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.history-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.history-text {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* CHAT PANEL */
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px 30px;
+
+  position: relative;
+
+  height: 100vh;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+}
+
+/* MESSAGES AREA */
+.messages {
+  flex: 1;
+
+  margin-top: 20px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+
+  align-items: flex-start;
+
+  padding-right: 10px;
+
+  min-height: 0;
+
+  scroll-behavior: smooth;
+}
+
+/* MESSAGE SCROLLBAR */
+.messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messages::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+  border-radius: 20px;
+}
+
+/* MESSAGE */
+.message {
+  padding: 14px 16px;
+  max-width: 70%;
+  border-radius: 16px;
+  font-size: 15px;
+  line-height: 1.55;
+  text-align: left;
+}
+
+/* USER */
+.message.user {
+  background: #6C4EB4;
+  color: #fff;
+  align-self: flex-end;
+}
+
+/* BOT */
+.message.bot {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  align-self: flex-start;
+  margin-top: 50px;
+}
+
+/* INPUT AREA */
+.input-area {
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  padding: 14px 18px;
+
+  border-radius: 18px;
+
+  display: flex;
+  gap: 12px;
+
+  margin-top: 15px;
+
+  flex-shrink: 0;
+}
+
+/* INPUT */
+.input-area input {
+  flex: 1;
+
+  background: transparent;
+
+  border: none;
+
+  color: white;
+
+  outline: none;
+
+  font-size: 15px;
+}
+
+/* BUTTON */
+.input-area button {
+  background: #6C4EB4;
+
+  border: none;
+
+  padding: 10px 22px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  color: white;
+
+  transition: 0.25s;
+
+  flex-shrink: 0;
+}
+
+.input-area button:hover {
+  background: #7d5ad1;
+}
+
+/* STATIC PAGE */
+.static-page {
+  flex: 1;
+
+  width: 100%;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding: 30px 50px 100px;
+
+  color: #f1f5f9;
+
+  scroll-behavior: smooth;
+
+  min-height: 0;
+}
+
+/* STATIC PAGE SCROLLBAR */
+.static-page::-webkit-scrollbar {
+  width: 8px;
+}
+
+.static-page::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+  border-radius: 20px;
+}
+
+/* CONTENT */
+.static-page pre {
+  width: 100%;
+
+  margin: 0;
+  padding: 0;
+
+  background: transparent;
+
+  border: none;
+
+  border-radius: 0;
+
+  box-shadow: none;
+
+  color: #f1f5f9;
+
+  font-size: 15px;
+
+  line-height: 2;
+
+  white-space: pre-wrap;
+
+  word-wrap: break-word;
+
+  text-align: left;
+}

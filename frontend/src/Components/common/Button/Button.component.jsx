@@ -1,0 +1,43 @@
+"use client";
+import React from "react";
+import { useNavigate } from "react-router-dom";
+
+function ButtonComponent({
+  text,
+  onClick,
+  className = "",
+  type,
+  navigate,
+  style,
+  disabled,
+  variant,
+}) {
+  // For navigate one page to other:-
+  let nav = useNavigate();
+
+  let handleClick = () => {
+    if (onClick) {
+      onClick();
+    }
+    if (navigate) {
+      nav(navigate);
+    }
+  };
+
+  return (
+    <div>
+      <button
+        onClick={handleClick}
+        className={className}
+        variant={variant}
+        type={type}
+        style={style}
+        disabled={disabled}
+      >
+        {text}
+      </button>
+    </div>
+  );
+}
+
+export default ButtonComponent;
